@@ -12,7 +12,7 @@ venv/
 __pycache__/
 *.py[cod]
 
-# Local databases
+# Local SQLite databases
 instance/
 *.db
 *.sqlite3
