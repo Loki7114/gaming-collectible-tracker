@@ -1,0 +1,21 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+.venv-old/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local databases
+instance/
+*.db
+*.sqlite3
+
+# macOS system files
+.DS_Store
